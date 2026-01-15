@@ -1,0 +1,4 @@
+﻿  源.cpp
+D:\艾馨怡\WUST\C\实验\实验4-1\explore2\源.cpp(21,23): warning C4101: “q”: 未引用的局部变量
+D:\艾馨怡\WUST\C\实验\实验4-1\explore2\源.cpp(21,10): warning C4101: “num”: 未引用的局部变量
+  explore2.vcxproj -> D:\艾馨怡\WUST\C\实验\实验4-1\x64\Debug\explore2.exe
