@@ -1,0 +1,6 @@
+﻿  源.cpp
+D:\艾馨怡\WUST\C\实验\实验7-2\实验7-2\源.cpp(48,9): warning C4244: “=”: 从“int”转换到“float”，可能丢失数据
+D:\艾馨怡\WUST\C\实验\实验7-2\实验7-2\源.cpp(51,9): warning C4244: “=”: 从“int”转换到“float”，可能丢失数据
+D:\艾馨怡\WUST\C\实验\实验7-2\实验7-2\源.cpp(54,9): warning C4244: “=”: 从“int”转换到“float”，可能丢失数据
+D:\艾馨怡\WUST\C\实验\实验7-2\实验7-2\源.cpp(57,9): warning C4244: “=”: 从“int”转换到“float”，可能丢失数据
+  实验7-2.vcxproj -> D:\艾馨怡\WUST\C\实验\实验7-2\x64\Debug\实验7-2.exe
